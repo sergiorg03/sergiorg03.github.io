@@ -1,22 +1,8 @@
 {
   "username": "sergiorg03",
   "totalContributions": 245,
-  "generatedAt": "2026-11-28T15:05:46.448015+00:00",
+  "generatedAt": "2026-11-29T15:07:02.662523+00:00",
   "weeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-11-28",
-          "contributionCount": 0,
-          "weekday": 5
-        },
-        {
-          "date": "2025-11-29",
-          "contributionCount": 0,
-          "weekday": 6
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -2042,6 +2028,15 @@
           "date": "2026-11-28",
           "contributionCount": 0,
           "weekday": 6
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-11-29",
+          "contributionCount": 0,
+          "weekday": 0
         }
       ]
     }
